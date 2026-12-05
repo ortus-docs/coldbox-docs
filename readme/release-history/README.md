@@ -36,6 +36,7 @@ If you need professional support, please contact [Ortus Solutions](https://www.o
 
 In this section, you will find the release notes and links for each version's documentation. If you are looking for the release notes of previous major versions, use the version switcher at the top left of this documentation book.
 
+* [Version 8.4.0](whats-new-with-8.4.0.md): `Router.allowEventOverrides()` closes off direct, unrouted handler execution via a client-supplied `?event=`/`form.event`
 * [Version 8.3.0](whats-new-with-8.3.0.md): browser testing with `@browser`, `Router.registerMiddleware()`, group route `meta`, route middleware in integration tests, thread-safe WireBox scope wiring, and implicit views disabled by default
 * [Version 8.2.0 - September 2026](whats-new-with-8.2.0.md): route-scoped middleware, HTTP caching primitives, Server-Sent Events and AI gateway routing
 * [Version 8.1.0 - April 2026](whats-new-with-8.1.0.md): AI and MCP routing with `toAi()` and `toMCP()`
