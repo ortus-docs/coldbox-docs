@@ -145,6 +145,7 @@ You can use the following methods to fine tune the configuration and operation o
 | `setExtensionDetection( boolean )`       | By default ColdBox detects URL extensions like `json, xml, html, pdf` which can allow you to build awesome RESTful web services. Default is **true**.                                                                     |
 | `setValidExtensions( list )`             | Tell the interceptor what valid extensions your application can listen to. By default it listens to: `json, jsont, xml, cfm, cfml, html, htm, rss, pdf`                                                                   |
 | `setThrowOnInvalidExtensions( boolean )` | By default ColdBox does not throw an exception when an invalid extension is detected. If **true**, then the interceptor will throw a 406 Invalid Requested Format Extension: {extension} exception. Default is **false**. |
+| `allowEventOverrides( boolean )` | Needs ColdBox 8.4+. If **false**, a client-supplied `url.event`/`form.event` can no longer select the event to run when no route matches the request; only a matched route or your configured default event can. Default is **true** (ColdBox's historical behavior). See [Security Best Practices](../../digging-deeper/security/best-practices.md#secure-by-default). |
 
 
 

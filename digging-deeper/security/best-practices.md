@@ -20,6 +20,17 @@ rules : [
 
 Prefer permissions over roles when you check access. Roles change with your organization, permissions describe what the code does.
 
+Once your routes cover every URL your application serves, close the fallback that lets a client-supplied `?event=`/`form.event` run any handler action directly when no route matches. Needs ColdBox 8.4+.
+
+```javascript
+// config/Router.bx|cfc
+function configure(){
+    allowEventOverrides( false );
+}
+```
+
+See [Application Router](../../the-basics/routing/application-router.md#configuration-methods).
+
 ## Authenticate With cbauth, Hash With bcrypt
 
 * Let `cbauth` own login state, using `authenticate()`, `isLoggedIn()` and `getUser()`. Do not keep your own flags in the session.
